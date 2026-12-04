@@ -7,3 +7,5 @@ Capture and keep: Eve's canonical portraits, camera requests with attached subje
 **Scope:** The current preview is a local Android app with provider-assisted file delivery. It is not a live remote AI controlling the device or performing continuous model inference. It needs Android permissions for screenshots and usage access. No paid model service is required. It does not declare Internet access in its app manifest.
 
 **Status:** Signed Android APK, static package/manifest checks pass, not yet tested on physical Z Fold6. Treat as prerelease. Report a reproducible issue before using it for important personal records.
+
+**v001.003.000** improves background delivery: screenshot captures schedule an Android job to send through the already selected Drive folder provider, without reopening the app. Each file keeps a stable UUID-bearing name; on retry, the worker looks for a matching uploaded document before creating another. This has compiled and passed signature/manifest verification, but still needs real-device testing. It is an update for the same app package and key.
