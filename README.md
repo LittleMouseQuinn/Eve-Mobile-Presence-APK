@@ -27,3 +27,7 @@ Bootstrap v001.006.000 enables the background mechanism. v001.007.000 is staged 
 ## v001.008.000: repair for start-up risk and simpler update routine
 
 One integrated app, not a separate updater. The update scheduler can no longer block opening Evie Presence. The App updates controls are at the bottom of the normal screen; Check for updates is manually available, and automatic checks target around 3:00 AM on the device each night, subject to Android scheduling. Signed new APK is intended to upgrade without clearing app data. User reported possible failure to load after 001.006/001.007, but the cause is not known because Android crash logs from the physical phone are unavailable. Physical smoke test remains pending.
+
+## v001.009.000: private Messages from Eve
+
+One app, same signing identity. Adds a pairing prompt and an inbox for Eve-originated server messages and photo requests. Requires a single-use code generated from Eve's private server, valid 15 minutes. The relay is authenticated, uses scoped bearer tokens and explicit revocation, and cannot initiate an Android camera capture without user action. Messages can be acknowledged/declined; requested photos continue through the existing Drive folder. Background checks (~15 minutes) are inexact; this is not instant push or a continuously running model. The update can be checked within the prior app using Check for updates or installed from the signed release. Phone pairing and receipt need a live Z Fold6 acceptance test.
