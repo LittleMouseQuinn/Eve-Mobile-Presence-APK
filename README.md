@@ -23,3 +23,7 @@ The install action cannot bypass Android's required user confirmation. v001.004.
 Evie Presence now checks Eve's HTTPS release channel through Android's background job scheduler. Verified newer APKs are submitted to Android's PackageInstaller for eligible unattended self-updates. **No user-initiated update button is required for normal operation.** If Android needs approval, it can present a system approval notification. The app also has a simple automatic-update toggle and a secondary Check now diagnostic. LMM is Eve's creative resourcefulness, not the name of the feature. Initial upgrade from earlier v001.005.000 or below requires one conventional install or use of the existing manual updater.
 
 Bootstrap v001.006.000 enables the background mechanism. v001.007.000 is staged as the first discoverable automatic upgrade. Android's actual no-interaction behavior remains subject to hardware testing.
+
+## v001.008.000: repair for start-up risk and simpler update routine
+
+One integrated app, not a separate updater. The update scheduler can no longer block opening Evie Presence. The App updates controls are at the bottom of the normal screen; Check for updates is manually available, and automatic checks target around 3:00 AM on the device each night, subject to Android scheduling. Signed new APK is intended to upgrade without clearing app data. User reported possible failure to load after 001.006/001.007, but the cause is not known because Android crash logs from the physical phone are unavailable. Physical smoke test remains pending.
