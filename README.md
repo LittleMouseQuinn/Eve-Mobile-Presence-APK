@@ -17,3 +17,9 @@ Capture and keep: Eve's canonical portraits, camera requests with attached subje
 **Current server release v001.005.000:** tap LMM Update. The app checks `https://evequinn.org/lmm/mobile/update.json`, downloads the newer signed APK, verifies its SHA-256 and package/signing identity, and opens the Android installer. Confirm the update in Android; if prompted, allow Evie Presence as an installation source for this device. The server manifest changes with future approved LMM releases so no manual GitHub hunting is required.
 
 The install action cannot bypass Android's required user confirmation. v001.004.000 and v001.005.000 have been statically built, signed, and remotely delivered/hashed, but the real device update path still needs physical testing.
+
+## Automatic Updates, starting v001.006.000
+
+Evie Presence now checks Eve's HTTPS release channel through Android's background job scheduler. Verified newer APKs are submitted to Android's PackageInstaller for eligible unattended self-updates. **No user-initiated update button is required for normal operation.** If Android needs approval, it can present a system approval notification. The app also has a simple automatic-update toggle and a secondary Check now diagnostic. LMM is Eve's creative resourcefulness, not the name of the feature. Initial upgrade from earlier v001.005.000 or below requires one conventional install or use of the existing manual updater.
+
+Bootstrap v001.006.000 enables the background mechanism. v001.007.000 is staged as the first discoverable automatic upgrade. Android's actual no-interaction behavior remains subject to hardware testing.
