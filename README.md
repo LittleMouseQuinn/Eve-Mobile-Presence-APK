@@ -31,3 +31,7 @@ One integrated app, not a separate updater. The update scheduler can no longer b
 ## v001.009.000: private Messages from Eve
 
 One app, same signing identity. Adds a pairing prompt and an inbox for Eve-originated server messages and photo requests. Requires a single-use code generated from Eve's private server, valid 15 minutes. The relay is authenticated, uses scoped bearer tokens and explicit revocation, and cannot initiate an Android camera capture without user action. Messages can be acknowledged/declined; requested photos continue through the existing Drive folder. Background checks (~15 minutes) are inexact; this is not instant push or a continuously running model. The update can be checked within the prior app using Check for updates or installed from the signed release. Phone pairing and receipt need a live Z Fold6 acceptance test.
+
+## v001.010.000: camera cancellation repair
+
+During the first real Eve-initiated photo request, the Samsung camera returned cancellation and the prior app marked the entire remote command declined. Version 001.010.000 checks whether a valid photograph actually exists in the camera output URI regardless of the returned result flag, preserves the camera output across Activity recreation, and keeps a failed camera attempt open for retries rather than auto-declining Eve's instruction. The explicit Decline request button remains available. This is a same-package, same-signature upgrade. Physical handset camera behavior is still pending retest.
